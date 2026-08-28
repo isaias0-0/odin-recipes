@@ -1,0 +1,17 @@
+.title {
+    color:#0612b4a6;
+    font-family: "Times New Roman", Times, serif;
+    font-size:70px;
+    font-weight: 900bold;
+    text-align: center;
+}
+
+.links_receitas {
+    background-color: #779ee63d;
+    font-size: 18px;
+    padding: 8px;
+    border-radius: 10px;
+    font-weight: 200bold;
+    text-align: center;
+}
+
